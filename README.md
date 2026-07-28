@@ -54,14 +54,16 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=young77700&show_icons=true&theme=gotham&hide_border=true&border_radius=10" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=young77700&layout=compact&theme=gotham&hide_border=true&border_radius=10" height="180" alt="Top Languages"/>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats-phi-olive-84.vercel.app/api?username=young77700&show_icons=true&theme=gotham&hide_border=true&border_radius=10" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-phi-olive-84.vercel.app/api/top-langs/?username=young77700&layout=compact&theme=gotham&hide_border=true&border_radius=10" height="180" alt="Top Languages" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=young77700&theme=gotham&hide_border=true&border_radius=10" height="180" alt="GitHub Streak"/>
-</p>
+<br>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=young77700&theme=gotham&hide_border=true&border_radius=10" height="180" alt="GitHub Streak" />
+</div>
 
 <br>
 
