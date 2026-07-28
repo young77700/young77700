@@ -2,11 +2,11 @@
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=250&section=header&text=Hoyoung%20Park&fontSize=60&fontAlignY=35&desc=Backend%20Developer&descAlignY=55&theme=ambient_gradient"/>
 </p>
 
-<h3 align="center">🌱 백엔드 개발자를 목표로 성장하고 있습니다</h3>
+<h3 align="center">백엔드 개발자를 목표로 성장하고 있습니다</h3>
 
 <br>
 
-## 👋 About Me
+## About Me
 
 - 현재 **Spring Boot 기반 개인/토이 프로젝트**를 준비하며 실전 감각을 쌓아가고 있습니다.
 - 관심 분야: `데이터베이스 설계`, `API 설계`, `MSA`
@@ -14,7 +14,7 @@
 
 <br>
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Language**
 <p>
@@ -42,17 +42,26 @@
 
 <br>
 
-## 📌 Projects
+## Projects
 
-> 진행 중인 프로젝트를 하나씩 추가해나갈 예정입니다.
-
-| 프로젝트 | 설명 | 기술 스택 | 링크 |
-|---|---|---|---|
-| 🚧 프로젝트명 (진행 예정) | 한 줄 소개 | Spring Boot, MySQL | [Repo 링크](#) |
+<details>
+<summary><b>🌱 MOZI : 노년층을 위한 AI 대화형 복지 추천 서비스 (Back-end & Infra)</b></summary>
 
 <br>
 
-## 📊 GitHub Stats
+| Category | Description |
+| :---: | :--- |
+| **About** | 복잡한 복지 정보를 쉽게 탐색할 수 있도록 돕는 대화형 플랫폼 (5인 팀 프로젝트) |
+| **Role** | Back-end Developer & Cloud Infra / PM |
+| **Tech Stack** | Java, Spring Boot, MySQL, AWS (VPC, EC2, RDS, ALB, Amplify) |
+| **Contributions** | - **AWS 아키텍처 구축:** VPC 내 Public/Private 서브넷 분리 및 다중 AZ 구성<br>- **백엔드 서버 개발:** Spring Boot, Spring Data JPA, Spring Security 활용<br>- **전체 인프라 배포:** 프론트엔드(Amplify), 백엔드(EC2), DB(RDS) 배포 및 환경 구성 |
+| **Links** | [🔗 GitHub Repository](https://github.com/zareebadasoko/MOZI) |
+
+</details>
+
+<br>
+
+## GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats-phi-olive-84.vercel.app/api?username=young77700&show_icons=true&theme=gotham&hide_border=true&border_radius=10" height="180" alt="GitHub Stats" />
@@ -67,7 +76,7 @@
 
 <br>
 
-## ✍️ Blog & Study Log
+## Blog & Study Log
 <!--
 블로그를 개설시 아래처럼 velog 배지나 최근 포스트 자동 업데이트를 추가
 
@@ -84,7 +93,7 @@
 
 <br>
 
-## 📮 Contact
+## Contact
 
 <p align="center">
   <a href="mailto:hopremium5123@gmail.com">
