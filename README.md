@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=250&section=header&text=Hoyoung%20Park&fontSize=60&fontAlignY=35&desc=Backend%20Developer&descAlignY=55&theme=ambient_gradient"/>
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=00c6ff,0072ff&height=150&section=header&text=Hoyoung%20Park&fontSize=50&fontAlignY=40&desc=Backend%20Developer&descAlignY=65"/>
 </p>
 
 <h3 align="center">백엔드 개발자를 목표로 성장하고 있습니다</h3>
@@ -8,7 +8,7 @@
 
 ## About Me
 
-- 현재 **Spring Boot 기반 개인/토이 프로젝트**를 준비하며 실전 감각을 쌓아가고 있습니다.
+- 현재 **Spring Boot 기반 개인 프로젝트**를 준비하며 실전 감각을 쌓아가고 있습니다.
 - 관심 분야: `데이터베이스 설계`, `API 설계`, `MSA`
   
 
@@ -105,5 +105,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=180&section=footer&theme=ambient_gradient"/>
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=00c6ff,0072ff&height=120&section=footer"/>
 </p>
