@@ -3,23 +3,21 @@
 **노년층을 위한 AI 대화형 복지 추천 서비스** · 2026.03 – 06 · 졸업 프로젝트 · 5인 팀<br>
 [Server](https://github.com/zareebadasoko-code/moji-backend) · [Web](https://github.com/zareebadasoko-code/moji-frontend) · [팀 저장소](https://github.com/zareebadasoko/MOZI)
 
-<a name="top-images"></a>
 <p>
-  <a href="#top-images"><img src="images/mozi/01-home.png" width="420"/></a>
-  <a href="#top-images"><img src="images/mozi/02-architecture.png" width="420"/></a>
+  <img src="images/mozi/01-home.png" width="420"/>
+  <img src="images/mozi/02-architecture.png" width="420"/>
 </p>
 
 ## 화면
 
-<a name="screens"></a>
 <table>
   <tr>
-    <td><a href="#screens"><img src="images/mozi/screen-01-chat.png" width="420"/></a></td>
-    <td><a href="#screens"><img src="images/mozi/screen-02-search.png" width="420"/></a></td>
+    <td><img src="images/mozi/screen-01-chat.png" width="420"/></td>
+    <td><img src="images/mozi/screen-02-search.png" width="420"/></td>
   </tr>
   <tr>
-    <td><a href="#screens"><img src="images/mozi/screen-03-detail.png" width="420"/></a></td>
-    <td><a href="#screens"><img src="images/mozi/screen-04-profile.png" width="420"/></a></td>
+    <td><img src="images/mozi/screen-03-detail.png" width="420"/></td>
+    <td><img src="images/mozi/screen-04-profile.png" width="420"/></td>
   </tr>
 </table>
 
@@ -77,10 +75,9 @@ Access Token은 짧게, Refresh Token은 DB에 저장하되 **원문이 아니�
 ### 5. RDS는 EC2만 접근할 수 있게 네트워크부터 막기
 기본 VPC의 서브넷은 모두 인터넷 게이트웨이로 나가는 퍼블릭 서브넷입니다. RDS의 퍼블릭 액세스만 끄는 데서 멈추지 않고 **인터넷 경로가 없는 라우팅 테이블을 만들어 RDS 서브넷에 붙여** 프라이빗 서브넷으로 분리했습니다. 보안 그룹은 `ALB → EC2 → RDS` 순서로 이어서, RDS는 **EC2 보안 그룹에서 오는 3306 연결만** 받습니다. 외부 HTTPS는 ALB에서 ACM 인증서로 끝내고 HTTP 요청은 HTTPS로 리다이렉트했습니다.
 
-<a name="infra-shots"></a>
 <p>
-  <a href="#infra-shots"><img src="images/mozi/03-alb-listeners.png" width="420"/></a>
-  <a href="#infra-shots"><img src="images/mozi/04-rds-sg.png" width="420"/></a>
+  <img src="images/mozi/03-alb-listeners.png" width="420"/>
+  <img src="images/mozi/04-rds-sg.png" width="420"/>
 </p>
 
 ## 트러블슈팅
