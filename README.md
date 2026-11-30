@@ -10,6 +10,38 @@
 
 ## Projects
 
+### 🗺️ MOIT · 위치 기반 타임캡슐 &nbsp;<sub>2026.11 · SMTHON 해커톤 · 5인 팀</sub>
+
+장소에 추억을 묻으면, 친구가 가까워질수록 **400m → 200m → 100m 단계로 드러나는** 서비스. 그 자리에 가야만 열 수 있습니다.
+
+<table>
+  <tr>
+    <th>400m · 안개</th>
+    <th>100m · 열기</th>
+    <th>잠금 질문</th>
+    <th>추억 묻기</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/MOIT-SMTHON/.github/main/profile/images/01-fog.jpg" width="170"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/MOIT-SMTHON/.github/main/profile/images/02-openable.jpg" width="170"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/MOIT-SMTHON/.github/main/profile/images/03-lock.jpg" width="170"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/MOIT-SMTHON/.github/main/profile/images/04-bury.jpg" width="170"/></td>
+  </tr>
+  <tr>
+    <td><sub>근처 어딘가에 있다는 것만.<br>중심이 어긋난 안개 원</sub></td>
+    <td><sub>100m 안에 들어오면<br>캡슐이 빛나고 [열기]</sub></td>
+    <td><sub>친구만 아는 답.<br>5번 틀리면 30분 대기</sub></td>
+    <td><sub>사진 · 영상 · 음성 · 글<br>공개 범위와 잠금 설정</sub></td>
+  </tr>
+</table>
+
+- **역할** 백엔드 전담 · 웹 프론트 기능 구현 · 안드로이드 앱 전담 (디자인은 팀원)
+- **규모** 2일 · API 34개 · 테이블 11개 · 웹 화면 13개 · 지오펜스 알림 앱
+- **핵심** 서버 기준 거리 단계 판정 · 위치 역추적을 막는 고정 안개 중심 · 인덱스를 타는 반경 검색 · 서명 URL 업로드 검증 · OS 지오펜스 알림
+- **기술** Java 21 · Spring Boot 4.2 · PostgreSQL · Flyway · Cloudflare R2 · React · TypeScript · Expo
+
+**[프로젝트 자세히 보기 →](projects/moit.md)** &nbsp;·&nbsp; [Server](https://github.com/MOIT-SMTHON/server) · [Web](https://github.com/MOIT-SMTHON/web) · [App](https://github.com/MOIT-SMTHON/app) · [Organization](https://github.com/MOIT-SMTHON)
+
 ### 👻 GDGhost · 동아리 부원 커뮤니티 &nbsp;<sub>2026.10 – 11 · 5인 팀</sub>
 
 선배에게 묻고 답이 쌓이는 GDGoC SMU 커뮤니티. 답이 없는 질문은 **AI가 맞는 선배를 골라 알림**을 보냅니다.
@@ -58,7 +90,7 @@
 
 | | |
 | --- | --- |
-| **Backend** | Java · Spring Boot · Spring Security · JPA · MySQL · Flyway |
+| **Backend** | Java · Spring Boot · Spring Security · JPA · MySQL · PostgreSQL · Flyway |
 | **Test** | JUnit 5 · MockMvc · Testcontainers |
 | **Infra** | Docker · GitHub Actions · AWS · Cloudflare (Workers · R2 · Workers AI) · Railway |
-| **Frontend** | React · TypeScript · TanStack Query |
+| **Frontend** | React · TypeScript · TanStack Query · React Native (Expo) |
