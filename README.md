@@ -12,7 +12,7 @@
 
 ### 🛡️ BRIDGE-K · 합동 지휘통제 콘솔 &nbsp;<sub>2026.11 · 상명대 K-방산 해커톤 · 4인 팀</sub>
 
-육 · 해 · 공군의 기록을 **한 지도와 한 객체 모델로** 통합하고, 근거를 인용하는 AI 분석과 결재까지 잇는 콘솔. 저는 상황도의 **군사 경계선 데이터**를 맡았습니다.
+육 · 해 · 공군의 기록을 **한 지도와 한 객체 모델로** 통합하고, 근거를 인용하는 AI 분석과 결재까지 잇는 콘솔. 저는 상황도의 **군사 경계선 지도 레이어**를 맡았습니다.
 
 <table>
   <tr>
@@ -35,10 +35,10 @@
   </tr>
 </table>
 
-- **역할** 백엔드 · 군사 경계선 데이터 파이프라인과 지도 레이어 전담 · 기획 회의와 교수 자문 3회 참여 (콘솔 핵심은 팀원 주도)
-- **규모** 1주 · 경계선 레이어 25종 · 좌표 검증 테스트 15개 · PR 6개
-- **핵심** 법령 · AIP 좌표와 OSM 결합 · EPSG:5179 미터 좌표계 버퍼 계산 · 레이어별 출처와 신뢰도 4단계 · 캐시로 오프라인 재현 · 빌드 중 자가 검증
-- **기술** Python 3.12 · Shapely · pyproj · GeoJSON · pytest · FastAPI · MapLibre GL · Modal · Vercel
+- **역할** 상황도 군사 경계선 레이어 (표시 · 설정 패널 · 정보 창) · 기획 회의 참여 (콘솔 핵심과 경계선 데이터는 팀원)
+- **규모** 1주 · 경계선 레이어 25종 · 용도별 색 계열 9개 · 신뢰도 4단계
+- **핵심** 신뢰도를 선 모양으로 표시 · 클릭 한 번에 출처 확인 · 선 우선 클릭 판정 · 데이터 속성 기반 스타일로 레이어 정의 최소화 · 밝은 · 위성 배경 대응
+- **기술** JavaScript · MapLibre GL · GeoJSON · FastAPI · Node 테스트 · Modal · Vercel
 
 **[프로젝트 자세히 보기 →](projects/bridge-k.md)** &nbsp;·&nbsp; 팀 저장소 비공개
 
@@ -144,8 +144,7 @@
 
 | | |
 | --- | --- |
-| **Backend** | Java · Spring Boot · Spring Security · JPA · MySQL · PostgreSQL · Flyway · Python · FastAPI |
-| **Test** | JUnit 5 · MockMvc · Testcontainers · pytest |
-| **GIS** | Shapely · pyproj · GeoJSON · MapLibre GL |
+| **Backend** | Java · Spring Boot · Spring Security · JPA · MySQL · PostgreSQL · Flyway |
+| **Test** | JUnit 5 · MockMvc · Testcontainers |
 | **Infra** | Docker · GitHub Actions · AWS · Cloudflare (Workers · R2 · Workers AI) · Railway |
-| **Frontend** | React · TypeScript · TanStack Query · React Native (Expo) |
+| **Frontend** | React · TypeScript · TanStack Query · React Native (Expo) · MapLibre GL |
