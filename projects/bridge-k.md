@@ -33,14 +33,12 @@
 
 ```mermaid
 flowchart LR
-  G["military-boundaries.geojson<br>25개 레이어 + 출처 · 신뢰도"] --> F["FastAPI 정적 제공"]
+  G["military-boundaries.geojson<br>25개 레이어 + 출처 · 신뢰도"] --> F["정적 파일로 제공"]
   F --> B["boundaries.js<br>색 · 굵기 계산, 레이어 정의"]
   B --> M["MapLibre 상황도"]
   P["설정 패널<br>(localStorage 저장)"] -- "켜진 레이어 id" --> B
   M -- "클릭 · 마우스 위치" --> I["정보 창<br>출처 · 방법 · 신뢰도"]
 ```
-
-콘솔 전체: FastAPI · SQLite(FTS5) · 브라우저 ES 모듈 · MapLibre + PMTiles 오프라인 지도 · Modal(H100)의 Kanana 2 30B · Vercel 프록시
 
 ## 기술적 의사결정
 

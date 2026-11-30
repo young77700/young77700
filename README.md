@@ -38,7 +38,7 @@
 - **역할** 상황도 군사 경계선 레이어 (표시 · 설정 패널 · 정보 창) · 기획 회의 참여 (콘솔 핵심과 경계선 데이터는 팀원)
 - **규모** 1주 · 경계선 레이어 25종 · 용도별 색 계열 9개 · 신뢰도 4단계
 - **핵심** 신뢰도를 선 모양으로 표시 · 클릭 한 번에 출처 확인 · 선 우선 클릭 판정 · 데이터 속성 기반 스타일로 레이어 정의 최소화 · 밝은 · 위성 배경 대응
-- **기술** JavaScript · MapLibre GL · GeoJSON · FastAPI · Node 테스트 · Modal · Vercel
+- **기술** JavaScript · MapLibre GL · GeoJSON · Node 테스트
 
 **[프로젝트 자세히 보기 →](projects/bridge-k.md)** &nbsp;·&nbsp; 팀 저장소 비공개
 
