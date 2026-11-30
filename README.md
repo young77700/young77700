@@ -112,16 +112,22 @@
 
 <table>
   <tr>
-    <th>서비스 화면</th>
-    <th>AWS 아키텍처</th>
+    <th>챗봇 상담</th>
+    <th>복지 찾기</th>
+    <th>복지 상세</th>
+    <th>내 정보</th>
   </tr>
   <tr>
-    <td align="center"><img src="projects/images/mozi/01-home.png" width="360"/></td>
-    <td align="center"><img src="projects/images/mozi/02-architecture.png" width="360"/></td>
+    <td align="center"><img src="projects/images/mozi/screen-01-chat.png" width="200"/></td>
+    <td align="center"><img src="projects/images/mozi/screen-02-search.png" width="200"/></td>
+    <td align="center"><img src="projects/images/mozi/screen-03-detail.png" width="200"/></td>
+    <td align="center"><img src="projects/images/mozi/screen-04-profile.png" width="200"/></td>
   </tr>
   <tr>
-    <td><sub>챗봇 상담 · 복지 분류 · 복지 찾기 · 북마크 · 내 정보</sub></td>
-    <td><sub>Amplify → ALB(HTTPS) → EC2 → 프라이빗 서브넷 RDS<br>RAG 챗봇 서버는 팀원 담당</sub></td>
+    <td><sub>말로 물으면 내 정보에 맞춰<br>복지를 골라 카드로 추천</sub></td>
+    <td><sub>키워드 · 카테고리 · 지역 · 출처<br>조건을 골라 직접 검색</sub></td>
+    <td><sub>지원 대상 · 신청 방법 · 담당 기관<br>북마크로 저장</sub></td>
+    <td><sub>시도 → 시군구 단계 선택<br>소득 · 가구 형태는 고정 선택지</sub></td>
   </tr>
 </table>
 

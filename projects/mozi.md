@@ -8,6 +8,21 @@
   <img src="images/mozi/02-architecture.png" width="420"/>
 </p>
 
+## 화면
+
+<table>
+  <tr>
+    <td><img src="images/mozi/screen-01-chat.png" width="420"/></td>
+    <td><img src="images/mozi/screen-02-search.png" width="420"/></td>
+  </tr>
+  <tr>
+    <td><img src="images/mozi/screen-03-detail.png" width="420"/></td>
+    <td><img src="images/mozi/screen-04-profile.png" width="420"/></td>
+  </tr>
+</table>
+
+<sub>※ 챗봇 서버는 시연 뒤 내려서, 챗봇 화면은 로컬 환경에서 실제 복지 데이터로 답변을 재현해 다시 찍었습니다.</sub>
+
 ## 개요
 
 복지 정보는 중앙부처 · 지자체 · 민간 · 서울시에 흩어져 있고, 찾으려면 키워드와 필터 조건을 알아야 합니다. 디지털 기기는 쓰지만 복잡한 탐색이 어려운 65세 이상 어르신에게는 큰 벽입니다. MOZI는 **"병원비 지원 받을 수 있는 거 있어?"처럼 말로 물으면** 나이 · 지역 · 상황에 맞는 복지를 골라 신청 방법까지 안내합니다.
