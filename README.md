@@ -10,6 +10,38 @@
 
 ## Projects
 
+### 🛡️ BRIDGE-K · 합동 지휘통제 콘솔 &nbsp;<sub>2026.11 · 상명대 K-방산 해커톤 · 4인 팀</sub>
+
+육 · 해 · 공군의 기록을 **한 지도와 한 객체 모델로** 통합하고, 근거를 인용하는 AI 분석과 결재까지 잇는 콘솔. 저는 상황도의 **군사 경계선 데이터**를 맡았습니다.
+
+<table>
+  <tr>
+    <th>군사 경계선 25종</th>
+    <th>출처 · 신뢰도</th>
+    <th>서해 상황도</th>
+    <th>온톨로지</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="projects/images/bridge-k/01-boundaries.jpg" width="170"/></td>
+    <td align="center"><img src="projects/images/bridge-k/02-source.jpg" width="170"/></td>
+    <td align="center"><img src="projects/images/bridge-k/03-situation.jpg" width="170"/></td>
+    <td align="center"><img src="projects/images/bridge-k/04-ontology.jpg" width="170"/></td>
+  </tr>
+  <tr>
+    <td><sub>육상 7 · 해상 6 · 공중 12.<br>용도별 색, 신뢰도별 선 모양</sub></td>
+    <td><sub>레이어마다 출처 · 방법 · 비고.<br>“참고선, 법적 경계 아님”</sub></td>
+    <td><sub>항적 · 시설 위에<br>NLL · 금지구역을 겹쳐 보기</sub></td>
+    <td><sub>객체 9종 · 관계 8종.<br>파생 객체는 보안 등급 상속</sub></td>
+  </tr>
+</table>
+
+- **역할** 백엔드 · 군사 경계선 데이터 파이프라인과 지도 레이어 전담 · 기획 회의와 교수 자문 3회 참여 (콘솔 핵심은 팀원 주도)
+- **규모** 1주 · 경계선 레이어 25종 · 좌표 검증 테스트 15개 · PR 6개
+- **핵심** 법령 · AIP 좌표와 OSM 결합 · EPSG:5179 미터 좌표계 버퍼 계산 · 레이어별 출처와 신뢰도 4단계 · 캐시로 오프라인 재현 · 빌드 중 자가 검증
+- **기술** Python 3.12 · Shapely · pyproj · GeoJSON · pytest · FastAPI · MapLibre GL · Modal · Vercel
+
+**[프로젝트 자세히 보기 →](projects/bridge-k.md)** &nbsp;·&nbsp; 팀 저장소 비공개
+
 ### 🗺️ MOIT · 위치 기반 타임캡슐 &nbsp;<sub>2026.11 · SMTHON 해커톤 · 5인 팀</sub>
 
 장소에 추억을 묻으면, 친구가 가까워질수록 **400m → 200m → 100m 단계로 드러나는** 서비스. 그 자리에 가야만 열 수 있습니다.
@@ -106,7 +138,8 @@
 
 | | |
 | --- | --- |
-| **Backend** | Java · Spring Boot · Spring Security · JPA · MySQL · PostgreSQL · Flyway |
-| **Test** | JUnit 5 · MockMvc · Testcontainers |
+| **Backend** | Java · Spring Boot · Spring Security · JPA · MySQL · PostgreSQL · Flyway · Python · FastAPI |
+| **Test** | JUnit 5 · MockMvc · Testcontainers · pytest |
+| **GIS** | Shapely · pyproj · GeoJSON · MapLibre GL |
 | **Infra** | Docker · GitHub Actions · AWS · Cloudflare (Workers · R2 · Workers AI) · Railway |
 | **Frontend** | React · TypeScript · TanStack Query · React Native (Expo) |
