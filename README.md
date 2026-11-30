@@ -74,15 +74,31 @@
 
 **[프로젝트 자세히 보기 →](projects/gdghost.md)** &nbsp;·&nbsp; [Server](https://github.com/Perfourmance/gdghost-server) · [Web](https://github.com/Perfourmance/gdghost-web) · [Organization](https://github.com/Perfourmance)
 
-### 🌱 MOZI · 노년층을 위한 AI 대화형 복지 추천 서비스 &nbsp;<sub>5인 팀</sub>
+### 🌱 MOZI · 노년층을 위한 AI 대화형 복지 추천 서비스 &nbsp;<sub>2026.03 – 06 · 졸업 프로젝트 · 5인 팀</sub>
 
-복잡한 복지 정보를 대화로 쉽게 찾도록 돕는 RAG 기반 서비스.
+나이 · 지역 · 상황만 말하면 맞는 복지를 찾아 주는 서비스. 여러 기관에 흩어진 복지 정보를 **검색이 아니라 대화로** 찾게 했습니다.
 
-- **역할** 백엔드 · 클라우드 인프라 · PM
-- **핵심** VPC Public/Private 서브넷 분리 · 다중 AZ 구성 · Amplify(프론트) · EC2(백엔드) · RDS(DB) 배포
-- **기술** Java · Spring Boot · Spring Security · JPA · MySQL · AWS (VPC, EC2, RDS, ALB, Amplify)
+<table>
+  <tr>
+    <th>서비스 화면</th>
+    <th>AWS 아키텍처</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="projects/images/mozi/01-home.png" width="360"/></td>
+    <td align="center"><img src="projects/images/mozi/02-architecture.png" width="360"/></td>
+  </tr>
+  <tr>
+    <td><sub>챗봇 상담 · 복지 분류 · 복지 찾기 · 북마크 · 내 정보</sub></td>
+    <td><sub>Amplify → ALB(HTTPS) → EC2 → 프라이빗 서브넷 RDS<br>RAG 챗봇 서버는 팀원 담당</sub></td>
+  </tr>
+</table>
 
-[GitHub](https://github.com/zareebadasoko/MOZI)
+- **역할** 백엔드 전담 · AWS 인프라 전담 · PM + 웹 프론트 구현 (RAG 챗봇은 팀원)
+- **규모** API 16개 · 테이블 12개 · 테스트 162개 · 복지 데이터 4개 출처 통합
+- **핵심** 출처별 스키마를 JPA 상속으로 통합 · 동적 검색 · Refresh Token Rotation · 챗봇 연동 계약과 장애 분류 · RDS 프라이빗 격리 · ALB + ACM HTTPS
+- **기술** Java 21 · Spring Boot 3.5 · Spring Security · JPA · MySQL · JUnit 5 · AWS (VPC, EC2, ALB, ACM, RDS, Amplify) · React
+
+**[프로젝트 자세히 보기 →](projects/mozi.md)** &nbsp;·&nbsp; [Server](https://github.com/zareebadasoko-code/moji-backend) · [Web](https://github.com/zareebadasoko-code/moji-frontend) · [팀 저장소](https://github.com/zareebadasoko/MOZI)
 
 <br>
 
