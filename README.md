@@ -110,6 +110,7 @@
 
 나이 · 지역 · 상황만 말하면 맞는 복지를 찾아 주는 서비스. 여러 기관에 흩어진 복지 정보를 **검색이 아니라 대화로** 찾게 했습니다.
 
+<a name="mozi-screens"></a>
 <table>
   <tr>
     <th>챗봇 상담</th>
@@ -118,10 +119,10 @@
     <th>내 정보</th>
   </tr>
   <tr>
-    <td align="center"><img src="projects/images/mozi/screen-01-chat.png" width="200"/></td>
-    <td align="center"><img src="projects/images/mozi/screen-02-search.png" width="200"/></td>
-    <td align="center"><img src="projects/images/mozi/screen-03-detail.png" width="200"/></td>
-    <td align="center"><img src="projects/images/mozi/screen-04-profile.png" width="200"/></td>
+    <td align="center"><a href="#mozi-screens"><img src="projects/images/mozi/screen-01-chat.png" width="200"/></a></td>
+    <td align="center"><a href="#mozi-screens"><img src="projects/images/mozi/screen-02-search.png" width="200"/></a></td>
+    <td align="center"><a href="#mozi-screens"><img src="projects/images/mozi/screen-03-detail.png" width="200"/></a></td>
+    <td align="center"><a href="#mozi-screens"><img src="projects/images/mozi/screen-04-profile.png" width="200"/></a></td>
   </tr>
   <tr>
     <td><sub>말로 물으면 내 정보에 맞춰<br>복지를 골라 카드로 추천</sub></td>
