@@ -40,7 +40,16 @@
 | AWS 인프라 (전담) | VPC · 보안 그룹 · EC2 · ALB · ACM · RDS · Amplify 구성과 배포, 시연 운영 Runbook, 시연 후 리소스 정리 |
 | 웹 프론트 | React 화면 11개 구현과 API 연동 (Claude Code를 적극 활용) |
 | PM | 일정 · 범위 관리, 팀 간 인터페이스 조율 |
-| RAG 챗봇 | 팀원 담당 (데이터 수집 · Hybrid Search · Reranker · 답변 생성) |
+| 챗봇 서버 | 팀원 담당 |
+
+## 사용 기술
+
+| 영역 | 기술 |
+| --- | --- |
+| 백엔드 | Java 21 · Spring Boot 3.5 · Spring Security · JWT · Spring Data JPA · MySQL 8 · Swagger(Springdoc) |
+| 테스트 | JUnit 5 · Mockito · MockMvc |
+| 인프라 | AWS (VPC · EC2 · ALB · ACM · RDS · Amplify) · systemd |
+| 프론트 | React · Vite · Tailwind CSS |
 
 ## 아키텍처
 
@@ -50,7 +59,7 @@ flowchart LR
   F -- "REST (JWT)" --> ALB["ALB<br>HTTPS · ACM"]
   ALB --> S["Spring Boot<br>(EC2)"]
   S --> DB[("MySQL<br>RDS · 프라이빗")]
-  S -- "질문 + 사용자 정보" --> C["RAG 챗봇<br>(FastAPI · 팀원)"]
+  S -- "질문 + 사용자 정보" --> C["챗봇 서버<br>(팀원)"]
   C -- "답변 + 추천 복지 ID" --> S
 ```
 
@@ -84,7 +93,7 @@ Access Token은 짧게, Refresh Token은 DB에 저장하되 **원문이 아니�
 
 ### 챗봇 응답이 매번 타임아웃
 - **문제** 실제 챗봇 서버와 연동하자 대화가 이어질수록 답변 대신 504 타임아웃이 돌아옴
-- **원인** Mock 단계에서 챗봇 타임아웃을 8초로 잡았는데, 실제 RAG 파이프라인(검색 → 리랭킹 → LLM 생성)은 7–11초, 이전 대화를 요약하는 멀티턴에서는 약 11초가 걸림
+- **원인** Mock 단계에서 챗봇 타임아웃을 8초로 잡았는데, 실제 챗봇 서버의 응답은 7–11초, 이전 대화를 이어 가는 멀티턴에서는 약 11초가 걸림
 - **해결** 운영 프로필의 타임아웃을 20초로 늘려 설정 값으로 분리했고, 화면에는 "답변을 준비 중" 대기 상태를 보여 주었습니다
 
 ### 사용자 프로필이 자유 입력이라 챗봇에 쓸 수 없음
