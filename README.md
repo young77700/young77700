@@ -131,7 +131,7 @@
   </tr>
 </table>
 
-- **역할** 백엔드 전담 · AWS 인프라 전담 · PM + 웹 프론트 구현 (챗봇 서버는 팀원)
+- **역할** 백엔드 전담 · AWS 인프라 전담 + 웹 프론트 구현 (챗봇 서버는 팀원)
 - **규모** API 16개 · 테이블 12개 · 테스트 162개 · 복지 데이터 4개 출처 통합
 - **핵심** 출처별 스키마를 JPA 상속으로 통합 · 동적 검색 · Refresh Token Rotation · 챗봇 연동 계약과 장애 분류 · RDS 프라이빗 격리 · ALB + ACM HTTPS
 - **기술** Java 21 · Spring Boot 3.5 · Spring Security · JWT · Spring Data JPA · MySQL 8 · JUnit 5 · Mockito · Swagger · AWS (VPC, EC2, ALB, ACM, RDS, Amplify) · React
