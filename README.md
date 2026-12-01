@@ -106,7 +106,7 @@
 
 **[프로젝트 자세히 보기 →](projects/gdghost.md)** &nbsp;·&nbsp; [Server](https://github.com/Perfourmance/gdghost-server) · [Web](https://github.com/Perfourmance/gdghost-web) · [Organization](https://github.com/Perfourmance)
 
-### 🌱 MOZI · 노년층을 위한 AI 대화형 복지 추천 서비스 &nbsp;<sub>2026.03 – 06 · 졸업 프로젝트 · 5인 팀</sub>
+### 🌱 MOZI · 노년층을 위한 AI 대화형 복지 추천 서비스 &nbsp;<sub>2026.03 – 06 · 캡스톤디자인 프로젝트 · 5인 팀</sub>
 
 나이 · 지역 · 상황만 말하면 맞는 복지를 찾아 주는 서비스. 여러 기관에 흩어진 복지 정보를 **검색이 아니라 대화로** 찾게 했습니다.
 
