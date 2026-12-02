@@ -2,7 +2,7 @@
 
 기획 문서부터 API · DB 설계, 구현, 테스트, 배포까지 **서비스 하나를 끝까지 만드는 것**을 좋아합니다.<br>
 "왜 이렇게 만들었는지"를 설명할 수 있는 코드를 쓰려고 합니다.<br>
-API와 DB 설계를 먼저 정하고 Claude Code로 구현한 뒤 코드를 직접 검토하고 테스트합니다.
+설계 문서를 먼저 쓰고 그 기준대로 Claude Code와 구현합니다.
 
 <a href="mailto:hopremium5123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/호영-박-3b1424373"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
