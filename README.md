@@ -1,7 +1,8 @@
 ## 안녕하세요, 백엔드 개발자 박호영입니다
 
 기획 문서부터 API · DB 설계, 구현, 테스트, 배포까지 **서비스 하나를 끝까지 만드는 것**을 좋아합니다.<br>
-"왜 이렇게 만들었는지"를 설명할 수 있는 코드를 쓰려고 합니다.
+"왜 이렇게 만들었는지"를 설명할 수 있는 코드를 쓰려고 합니다.<br>
+구현에는 Claude Code를 활용하고 설계 결정과 검증은 직접 합니다.
 
 <a href="mailto:hopremium5123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/호영-박-3b1424373"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
