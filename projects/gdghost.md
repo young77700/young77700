@@ -1,6 +1,6 @@
 # 👻 GDGhost
 
-**GDGoC SMU 부원 전용 커뮤니티** · 2026.10.09 – 11.19 · 5인 팀<br>
+**GDGoC SMU 부원 전용 커뮤니티** · 2026.10.09 – 11.19 · 5인 팀 · **GDGoC SMU 7기 1차 프로젝트 2위**<br>
 [Server](https://github.com/Perfourmance/gdghost-server) · [Web](https://github.com/Perfourmance/gdghost-web) · [Organization](https://github.com/Perfourmance)
 
 <p>

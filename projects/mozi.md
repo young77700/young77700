@@ -1,6 +1,6 @@
 # 🌱 MOZI
 
-**노년층을 위한 AI 대화형 복지 추천 서비스** · 2026.03 – 06 · 캡스톤디자인 프로젝트 · 5인 팀<br>
+**노년층을 위한 AI 대화형 복지 추천 서비스** · 2026.03 – 06 · 캡스톤디자인 프로젝트 · 5인 팀 · **캡스톤디자인 경진대회 장려상**<br>
 [Server](https://github.com/zareebadasoko-code/moji-backend) · [Web](https://github.com/zareebadasoko-code/moji-frontend) · [팀 저장소](https://github.com/zareebadasoko/MOZI)
 
 <p>
